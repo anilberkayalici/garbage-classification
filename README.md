@@ -4,6 +4,9 @@ Image classification study on a public garbage/waste dataset using Google Colab 
 
 > Status: Course project / prototype (baseline model).
 
+## Open in Colab
+https://colab.research.google.com/github/anilberkayalici/garbage-classification/blob/main/Garbage_Classification.ipynb
+
 ## Dataset
 - Total images: **15,515**
 - Classes (12): `battery`, `biological`, `brown-glass`, `cardboard`, `clothes`, `green-glass`,
